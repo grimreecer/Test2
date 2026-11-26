@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/grimr/source/repos/Signalis_Made_By_a_Chud/Signalis_Made_By_a_Chud/Content/File.spritefont</SourceFile>
+  <SourceTime>2026-09-20T11:11:19.5200119+01:00</SourceTime>
+  <DestFile>C:/Users/grimr/source/repos/Signalis_Made_By_a_Chud/Signalis_Made_By_a_Chud/Content/bin/DesktopGL/Content/File.xnb</DestFile>
+  <DestTime>2026-09-21T13:09:56.6300457+01:00</DestTime>
+  <Importer>FontDescriptionImporter</Importer>
+  <ImporterTime>2026-08-14T22:50:10+01:00</ImporterTime>
+  <Processor>FontDescriptionProcessor</Processor>
+  <ProcessorTime>2026-08-14T22:50:10+01:00</ProcessorTime>
+  <Parameters>
+    <Key>PremultiplyAlpha</Key>
+    <Value>True</Value>
+  </Parameters>
+  <Parameters>
+    <Key>TextureFormat</Key>
+    <Value>Compressed</Value>
+  </Parameters>
+  <Parameters>
+    <Key>Version</Key>
+    <Value>3.8.5.1</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

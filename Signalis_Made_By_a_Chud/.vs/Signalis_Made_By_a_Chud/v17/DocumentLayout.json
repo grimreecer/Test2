@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|c:\\users\\grimr\\source\\repos\\signalis_made_by_a_chud\\signalis_made_by_a_chud\\game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|solutionrelative:signalis_made_by_a_chud\\game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|c:\\users\\grimr\\source\\repos\\signalis_made_by_a_chud\\signalis_made_by_a_chud\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|solutionrelative:signalis_made_by_a_chud\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|c:\\users\\grimr\\source\\repos\\signalis_made_by_a_chud\\signalis_made_by_a_chud\\thechanged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|solutionrelative:signalis_made_by_a_chud\\thechanged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|c:\\users\\grimr\\source\\repos\\signalis_made_by_a_chud\\signalis_made_by_a_chud\\sprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|solutionrelative:signalis_made_by_a_chud\\sprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|c:\\users\\grimr\\source\\repos\\signalis_made_by_a_chud\\signalis_made_by_a_chud\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|solutionrelative:signalis_made_by_a_chud\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|c:\\users\\grimr\\source\\repos\\signalis_made_by_a_chud\\signalis_made_by_a_chud\\grenade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|solutionrelative:signalis_made_by_a_chud\\grenade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|c:\\users\\grimr\\source\\repos\\signalis_made_by_a_chud\\signalis_made_by_a_chud\\survior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66F32CCF-1FD3-428C-B164-F3E56E35E9A5}|Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud.csproj|solutionrelative:signalis_made_by_a_chud\\survior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Game1.cs",
+              "DocumentMoniker": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Game1.cs",
+              "RelativeDocumentMoniker": "Signalis_Made_By_a_Chud\\Game1.cs",
+              "ToolTip": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Game1.cs",
+              "RelativeToolTip": "Signalis_Made_By_a_Chud\\Game1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T09:52:26.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Grenade.cs",
+              "DocumentMoniker": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Grenade.cs",
+              "RelativeDocumentMoniker": "Signalis_Made_By_a_Chud\\Grenade.cs",
+              "ToolTip": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Grenade.cs",
+              "RelativeToolTip": "Signalis_Made_By_a_Chud\\Grenade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-12T20:42:15.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sprite.cs",
+              "DocumentMoniker": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Sprite.cs",
+              "RelativeDocumentMoniker": "Signalis_Made_By_a_Chud\\Sprite.cs",
+              "ToolTip": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Sprite.cs",
+              "RelativeToolTip": "Signalis_Made_By_a_Chud\\Sprite.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T13:43:38.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TheChanged.cs",
+              "DocumentMoniker": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\TheChanged.cs",
+              "RelativeDocumentMoniker": "Signalis_Made_By_a_Chud\\TheChanged.cs",
+              "ToolTip": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\TheChanged.cs",
+              "RelativeToolTip": "Signalis_Made_By_a_Chud\\TheChanged.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwBcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-08T12:17:32.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Door.cs",
+              "DocumentMoniker": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Door.cs",
+              "RelativeDocumentMoniker": "Signalis_Made_By_a_Chud\\Door.cs",
+              "ToolTip": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Door.cs",
+              "RelativeToolTip": "Signalis_Made_By_a_Chud\\Door.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-21T14:55:04.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Bullet.cs",
+              "RelativeDocumentMoniker": "Signalis_Made_By_a_Chud\\Bullet.cs",
+              "ToolTip": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Bullet.cs",
+              "RelativeToolTip": "Signalis_Made_By_a_Chud\\Bullet.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T13:47:23.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Survior.cs",
+              "DocumentMoniker": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Survior.cs",
+              "RelativeDocumentMoniker": "Signalis_Made_By_a_Chud\\Survior.cs",
+              "ToolTip": "C:\\Users\\grimr\\source\\repos\\Signalis_Made_By_a_Chud\\Signalis_Made_By_a_Chud\\Survior.cs",
+              "RelativeToolTip": "Signalis_Made_By_a_Chud\\Survior.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T13:20:40.208Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

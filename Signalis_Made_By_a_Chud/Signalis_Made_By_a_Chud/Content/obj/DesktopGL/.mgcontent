@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/grimr/source/repos/Signalis_Made_By_a_Chud/Signalis_Made_By_a_Chud/Content/anythingbutthis.png</File>
+    <File>C:/Users/grimr/source/repos/Signalis_Made_By_a_Chud/Signalis_Made_By_a_Chud/Content/bullet.png</File>
+    <File>C:/Users/grimr/source/repos/Signalis_Made_By_a_Chud/Signalis_Made_By_a_Chud/Content/DoorUnlocked - Copy.png</File>
+    <File>C:/Users/grimr/source/repos/Signalis_Made_By_a_Chud/Signalis_Made_By_a_Chud/Content/enemy.png</File>
+    <File>C:/Users/grimr/source/repos/Signalis_Made_By_a_Chud/Signalis_Made_By_a_Chud/Content/File.spritefont</File>
+    <File>C:/Users/grimr/source/repos/Signalis_Made_By_a_Chud/Signalis_Made_By_a_Chud/Content/replika.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
